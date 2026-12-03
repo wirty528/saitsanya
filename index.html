@@ -1,0 +1,272 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>КореяЛенд — автозапчасти Hyundai, Kia, Land Rover</title>
+<style>
+:root{--bg:#f3f1ed;--card:#fff;--tx:#16181d;--mut:#697080;--ac:#ff4a2b;--bd:#e6e2db;--hd:#ffffffd9;--sh:0 8px 28px #1a1d2412;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1014;--card:#171a21;--tx:#f0f1f4;--mut:#9ba2b0;--bd:#262b35;--hd:#12151bd9;--sh:0 8px 28px #0007;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1014;--card:#171a21;--tx:#f0f1f4;--mut:#9ba2b0;--bd:#262b35;--hd:#12151bd9;--sh:0 8px 28px #0007;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 18px}
+header{background:var(--hd);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+header .w{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em;text-decoration:none;color:var(--tx)}.logo:before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--ac);margin-right:8px;transform:rotate(45deg)}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}nav a{color:var(--mut);text-decoration:none;padding:8px 13px;border-radius:99px;font-size:15px;font-weight:500}
+nav a.on,nav a:hover{background:#ff4a2b1c;color:var(--ac)}
+.hero{background:radial-gradient(600px 300px at 85% 10%,#ff4a2b55,transparent),linear-gradient(135deg,#14161b,#241613);color:#fff;padding:64px 0 72px;border-radius:0 0 32px 32px}
+.hero h1{font-size:clamp(28px,5.5vw,48px);line-height:1.1;letter-spacing:-.03em;margin:0 0 14px;max-width:700px}.hero p{color:#c9ced8;max-width:540px;margin:0 0 24px;font-size:17px}
+.btn{display:inline-block;background:var(--ac);color:#fff;border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;box-shadow:0 6px 16px #ff4a2b40;transition:.15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.btn.g{background:transparent;color:var(--tx);border:1px solid var(--bd);box-shadow:none}.btn.s{padding:8px 14px;font-size:14px;border-radius:10px}
+h2{margin:34px 0 16px;font-size:24px;letter-spacing:-.02em}h3{letter-spacing:-.01em}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:-36px;position:relative}
+.feat div{background:var(--card);border-radius:16px;padding:16px;box-shadow:var(--sh);display:flex;flex-direction:column;border:1px solid var(--bd)}.feat span{color:var(--mut);font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.tile{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px 14px;text-align:center;cursor:pointer;font-weight:700;font-size:18px;box-shadow:var(--sh);transition:.15s}
+.tile:hover{border-color:var(--ac);transform:translateY(-2px)}.tile small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh);transition:.15s}.card:hover{transform:translateY(-3px)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--bd),transparent);display:flex;align-items:center;justify-content:center;font-size:48px;color:var(--mut);overflow:hidden;position:relative;text-decoration:none}
+.ph img{width:100%;height:100%;object-fit:cover}.bdg{position:absolute;top:10px;left:10px;font-style:normal;font-size:12px;background:var(--tx);color:var(--bg);padding:3px 10px;border-radius:99px}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag{font-size:12px;color:var(--ac);font-weight:700;text-transform:uppercase;letter-spacing:.04em}.sku{font-size:13px;color:var(--mut)}
+.cb h3{margin:0;font-size:17px;line-height:1.3}.tt{text-decoration:none}.tt:hover h3{color:var(--ac)}.desc{font-size:15px;color:var(--mut)}
+.pr{font-size:22px;font-weight:800;margin-top:auto;letter-spacing:-.02em}.pr.big{font-size:34px;margin:10px 0}.st{font-size:14px;font-weight:500}.ok{color:#1c9a4b}.no{color:#d0432f}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:7px 15px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--tx);border-color:var(--tx);color:var(--bg)}
+input,select,textarea{font:inherit;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid #ff4a2b66;border-color:var(--ac)}
+.bar input{max-width:280px;margin-left:auto}
+.pg{display:flex;gap:6px;justify-content:center;margin:24px 0;flex-wrap:wrap}
+.panel{background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--ac);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:var(--sh)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:10px}
+label{font-size:13px;color:var(--mut);display:block;margin-bottom:4px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;margin-bottom:12px}
+.crumbs{margin:22px 0 6px;color:var(--mut);font-size:14px}.crumbs a{text-decoration:none}
+.pd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;margin-top:10px}
+@media(max-width:720px){.pd{grid-template-columns:1fr}}
+.pdi{background:var(--card);border:1px solid var(--bd);border-radius:22px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;font-size:80px;overflow:hidden;box-shadow:var(--sh)}.pdi img{width:100%;height:100%;object-fit:cover}
+.pd h1{margin:6px 0;font-size:clamp(24px,4vw,34px);letter-spacing:-.02em;line-height:1.15}
+.spec{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--bd)}
+.spec td{padding:12px 16px;border-bottom:1px solid var(--bd)}.spec td:first-child{color:var(--mut);width:42%}.spec tr:nth-child(even){background:#8881}
+footer{margin-top:48px;padding:26px 0;background:var(--card);border-top:1px solid var(--bd);color:var(--mut);font-size:14px}
+.empty{text-align:center;color:var(--mut);padding:44px 0}.n{width:90px}.rc{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.rowc{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style></head><body>
+<div id="app"></div>
+<script id="data" type="application/json">{"shop": {"name": "КореяЛенд", "phone": "+7 (000) 000-00-00", "wa": "70000000000", "tg": "username", "addr": "Укажите адрес в админ-панели", "hours": "Пн–Сб 9:00–19:00", "delivery": "Курьером по городу, транспортными компаниями по России, самовывоз.", "pay": "Наличными, картой, переводом."}, "products": [{"id": "p1", "name": "Колодки тормозные передние", "brand": "Hyundai", "cat": "Тормоза", "sku": "DEMO-H001", "price": 3200, "stock": 12, "desc": "Solaris, Creta. Комплект на ось.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p2", "name": "Фильтр масляный", "brand": "Kia", "cat": "Фильтры", "sku": "DEMO-K002", "price": 450, "stock": 40, "desc": "Rio, Ceed, Sportage.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p3", "name": "Амортизатор передний", "brand": "Kia", "cat": "Подвеска", "sku": "DEMO-K003", "price": 5600, "stock": 6, "desc": "Sportage, правый/левый.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p4", "name": "Свечи зажигания (комплект 4 шт.)", "brand": "Hyundai", "cat": "Двигатель", "sku": "DEMO-H004", "price": 2400, "stock": 18, "desc": "Иридиевые, Elantra, Tucson.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p6", "name": "Фильтр воздушный", "brand": "Land Rover", "cat": "Фильтры", "sku": "DEMO-L006", "price": 1900, "stock": 9, "desc": "Range Rover Sport, Discovery 4.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p7", "name": "Пневмобаллон задний", "brand": "Land Rover", "cat": "Подвеска", "sku": "DEMO-L007", "price": 18500, "stock": 0, "desc": "Под заказ, 3–5 дней.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p8", "name": "Ремень ГРМ в сборе", "brand": "SsangYong", "cat": "Двигатель", "sku": "DEMO-S008", "price": 6700, "stock": 5, "desc": "Actyon, Kyron.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p9", "name": "Стойка стабилизатора", "brand": "Hyundai", "cat": "Подвеска", "sku": "DEMO-H009", "price": 780, "stock": 30, "desc": "Solaris, Accent.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p10", "name": "Аккумулятор 60 Ач", "brand": "Kia", "cat": "Электрика", "sku": "DEMO-K010", "price": 7300, "stock": 8, "desc": "Азия, пусковой ток 540 А.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p11", "name": "Фильтр салонный угольный", "brand": "Hyundai", "cat": "Фильтры", "sku": "DEMO-H011", "price": 620, "stock": 25, "desc": "Creta, Tucson, Santa Fe.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p12", "name": "Датчик ABS задний", "brand": "Land Rover", "cat": "Электрика", "sku": "DEMO-L012", "price": 3900, "stock": 3, "desc": "Freelander 2, Evoque.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}, {"id": "p13", "name": "Тормозные колодки задние", "brand": "Kia", "cat": "Тормоза", "sku": "DEMO-K013", "price": 2100, "stock": 14, "desc": "Rio, Ceed.", "specs": "Производитель: уточняйте\nСтрана: Корея\nСостояние: новое\nГарантия: 6 месяцев"}]}</script>
+<script>
+const PUB=true;
+const $=s=>document.querySelector(s),DATA=JSON.parse($('#data').textContent),PER=8;
+const BR=['Hyundai','Kia','SsangYong','Land Rover'],CATS=['Тормоза','Фильтры','Двигатель','Подвеска','Электрика'];
+const S={name:'',v:location.hash.slice(1)||'home',brand:'Все',cat:'Все',q:'',page:1,admin:false,form:false,img:''};
+let ART=null;
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>Number(n).toLocaleString('ru-RU')+' ₽';
+if(!PUB)try{const o=localStorage.getItem('shopdata');if(o)Object.assign(DATA,JSON.parse(o))}catch(e){}
+const SH=DATA.shop,PHONE=SH.phone,NL=String.fromCharCode(10);
+let CART={};try{CART=JSON.parse(localStorage.getItem('cart')||'{}')}catch(e){}
+const cnt=()=>Object.values(CART).reduce((a,b)=>a+b,0);
+const items=()=>Object.keys(CART).map(id=>({p:DATA.products.find(p=>p.id===id),n:CART[id]})).filter(x=>x.p);
+function cartAdd(id,n){CART[id]=Math.max(0,(CART[id]||0)+n);if(!CART[id])delete CART[id];try{localStorage.setItem('cart',JSON.stringify(CART))}catch(e){}const c=$('#cc');if(c)c.textContent=cnt()}
+
+function card_old(p){
+ return `<div class="card"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="">`:'⚙️'}</div><div class="cb">
+ <span class="tag">${esc(p.brand)} · ${esc(p.cat)}</span><h3>${esc(p.name)}</h3><div class="sku">Артикул: ${esc(p.sku)}</div>
+ <div class="desc">${esc(p.desc)}</div>
+ <div class="st ${p.stock>0?'ok':'no'}">${p.stock>0?'В наличии: '+esc(p.stock)+' шт.':'Под заказ'}</div>
+ <div class="pr">${money(p.price)}</div>
+ <a class="btn s" href="tel:${PHONE.replace(/[^+\d]/g,'')}">Заказать</a>
+ ${S.admin?`<button class="btn s g" data-del="${esc(p.id)}">Удалить</button>`:''}</div></div>`;
+}
+function nav_old(){
+ const l=[['home','Главная'],['catalog','Каталог'],['contacts','Доставка и контакты'],...(window.claude||S.admin?[['admin','⚙ Админ-панель']]:[])];
+ return `<header><div class="w"><a class="logo" href="#home">Корея<b>Ленд</b></a><nav>${l.map(([k,t])=>`<a href="#${k}" class="${S.v===k?'on':''}">${t}</a>`).join('')}</nav></div></header>`;
+}
+function home(){
+ const n=b=>DATA.products.filter(p=>p.brand===b).length;
+ return `<div class="hero"><div class="w"><h1>Запчасти для корейских авто и Land Rover</h1><p>Оригинал и качественные аналоги. Подбор по VIN, быстрая доставка по городу и в регионы.</p><a class="btn" href="#catalog">Перейти в каталог</a></div></div>
+ <div class="w"><div class="feat"><div>🚚<b>Быстрая доставка</b><span>по городу и в регионы</span></div><div>🔧<b>Подбор по VIN</b><span>поможем найти нужную деталь</span></div><div>✅<b>Гарантия</b><span>на оригинал и аналоги</span></div></div></div><div class="w"><h2>Выберите марку</h2><div class="tiles">${BR.map(b=>`<div class="tile" data-brand="${b}">${b}<small>${n(b)} поз.</small></div>`).join('')}</div>
+ <h2>Новые поступления</h2><div class="grid">${DATA.products.filter(p=>!p.hidden).slice(-4).reverse().map(card).join('')}</div></div>`;
+}
+function filtered(){
+ const q=S.q.trim().toLowerCase();
+ return DATA.products.filter(p=>(S.admin||!p.hidden)&&(S.brand==='Все'||p.brand===S.brand)&&(S.cat==='Все'||p.cat===S.cat)&&(!q||(p.name+p.sku+p.desc).toLowerCase().includes(q)));
+}
+function list(){
+ const f=filtered(),pages=Math.max(1,Math.ceil(f.length/PER));if(S.page>pages)S.page=pages;
+ const it=f.slice((S.page-1)*PER,S.page*PER);
+ $('#list').innerHTML=(it.length?`<div class="grid">${it.map(card).join('')}</div>`:'<div class="empty">Ничего не найдено</div>')+
+ (pages>1?`<div class="pg">${Array.from({length:pages},(_,i)=>`<button class="chip ${i+1===S.page?'on':''}" data-pg="${i+1}">${i+1}</button>`).join('')}</div>`:'');
+}
+function chips(arr,key){return ['Все',...arr].map(x=>`<button class="chip ${S[key]===x?'on':''}" data-f="${key}" data-val="${esc(x)}">${esc(x)}</button>`).join('')}
+function catalog(){
+ return `<div class="w"><h2>Каталог запчастей</h2>
+ ${S.admin?`<div style="margin-bottom:14px"><button class="btn" id="add">${S.form?'Закрыть форму':'＋ Добавить товар'}</button></div>`:''}
+ ${S.admin&&S.form?formHtml():''}
+ <div class="bar">${chips(BR,'brand')}</div><div class="bar">${chips(CATS,'cat')}<input id="q" placeholder="Поиск по названию или артикулу" value="${esc(S.q)}"></div>
+ <div id="list"></div></div>`;
+}
+function formHtml(){
+ return `<div class="panel"><div class="fg">
+ <div><label>Название</label><input id="f_name"></div>
+ <div><label>Марка</label><select id="f_brand">${BR.map(b=>`<option>${b}</option>`).join('')}</select></div>
+ <div><label>Категория</label><select id="f_cat">${CATS.map(b=>`<option>${b}</option>`).join('')}</select></div>
+ <div><label>Артикул</label><input id="f_sku"></div>
+ <div><label>Цена, ₽</label><input id="f_price" type="number" min="0"></div>
+ <div><label>Количество на складе</label><input id="f_stock" type="number" min="0" value="1"></div></div>
+ <div style="margin-bottom:10px"><label>Описание / применимость</label><textarea id="f_desc" rows="2"></textarea></div>
+ <div style="margin-bottom:10px"><label>Характеристики (каждая с новой строки: Название: значение)</label><textarea id="f_specs" rows="4" placeholder="Производитель: Mobis&#10;Страна: Корея&#10;Вес: 1,2 кг"></textarea></div>
+ <div style="margin-bottom:10px"><label>Фото (необязательно)</label><input id="f_img" type="file" accept="image/*"></div>
+ <button class="btn" id="save">Опубликовать товар</button> <span id="msg" class="sku"></span></div>`;
+}
+function contacts_old(){
+ return `<div class="w"><h2>Доставка и контакты</h2>
+ <div class="box"><b>Доставка</b><br>Курьером по городу в день заказа, транспортными компаниями по России. Самовывоз со склада.</div>
+ <div class="box"><b>Оплата</b><br>Наличными, картой, переводом, безнал для организаций.</div>
+ <div class="box"><b>Контакты</b><br>Телефон: <a href="tel:${PHONE.replace(/[^+\d]/g,'')}">${PHONE}</a><br>Адрес: укажите адрес магазина<br>Пн–Сб 9:00–19:00</div></div>`;
+}
+function admin(){
+ if(!S.admin&&!window.claude)return loginHtml();
+ if(!S.admin)return `<div class="w"><h2>Вход для администратора</h2><div class="box">Вход выполняется через аккаунт Claude. Откройте сайт под аккаунтом, которому владелец выдал доступ редактора, и здесь появится панель управления товарами.</div></div>`;
+ return `<div class="w"><h2>Панель администратора</h2><div class="box"><b>👤 ${esc(S.name||'Администратор')}</b><br><span class="sku">Роль: администратор магазина · товаров в каталоге: ${DATA.products.length}</span></div>
+ ${window.claude?'':dlBox()}<div id="ords"></div>${shopForm()}<h3>Добавить товар</h3>${formHtml()}<h3>Все товары</h3>
+ ${DATA.products.map(p=>`<div class="box" style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span><b>${esc(p.name)}</b><br><span class="sku">${esc(p.brand)} · ${esc(p.sku)} · ${money(p.price)} · ${esc(p.stock)} шт.${p.hidden?' · скрыт':''}</span></span><span class="rc"><input class="n" id="pr_${esc(p.id)}" type="number" value="${esc(p.price)}" title="Цена"><input class="n" id="st_${esc(p.id)}" type="number" value="${esc(p.stock)}" title="Остаток"><button class="btn s g" data-upd="${esc(p.id)}">Сохранить</button><button class="btn s g" data-hide="${esc(p.id)}">${p.hidden?'Показать':'Скрыть'}</button><button class="btn s g" data-del="${esc(p.id)}">Удалить</button></span></div>`).join('')}</div>`;
+}
+function card(p){
+ const u='#p-'+esc(p.id);
+ return `<div class="card"><a class="ph" href="${u}">${p.img?`<img src="${esc(p.img)}" alt="">`:'⚙️'}${p.stock>0?'':'<i class="bdg">Под заказ</i>'}</a><div class="cb">
+ <span class="tag">${esc(p.brand)} · ${esc(p.cat)}${p.hidden?' · скрыт':''}</span><a class="tt" href="${u}"><h3>${esc(p.name)}</h3></a><div class="sku">Арт. ${esc(p.sku)}</div>
+ <div class="pr">${money(p.price)}</div>
+ <div class="rc"><button class="btn s" data-cart="${esc(p.id)}">В корзину</button><a class="btn s g" href="${u}">Подробнее</a></div>
+ ${S.admin?`<button class="btn s g" data-del="${esc(p.id)}">Удалить</button>`:''}</div></div>`;
+}
+function productView(){
+ const p=DATA.products.find(x=>x.id===S.pid);
+ if(!p)return `<div class="w"><div class="empty">Товар не найден. <a href="#catalog">В каталог</a></div></div>`;
+ const sp=String(p.specs||'').split(NL).map(l=>l.split(':')).filter(a=>a.length>1&&a[0].trim()).map(a=>[a[0].trim(),a.slice(1).join(':').trim()]);
+ const rel=DATA.products.filter(x=>x.id!==p.id&&!x.hidden&&(x.brand===p.brand||x.cat===p.cat)).slice(0,4);
+ return `<div class="w"><div class="crumbs"><a href="#catalog">Каталог</a> › ${esc(p.brand)} › ${esc(p.name)}</div>
+ <div class="pd"><div class="pdi">${p.img?`<img src="${esc(p.img)}" alt="">`:'<span>⚙️</span>'}</div><div><span class="tag">${esc(p.brand)} · ${esc(p.cat)}</span><h1>${esc(p.name)}</h1><div class="sku">Артикул: ${esc(p.sku)}</div>
+ <div class="pr big">${money(p.price)}</div><div class="st ${p.stock>0?'ok':'no'}">${p.stock>0?'В наличии: '+esc(p.stock)+' шт.':'Под заказ'}</div>
+ <p class="desc">${esc(p.desc)}</p><div class="rc"><button class="btn" data-cart="${esc(p.id)}">В корзину</button><a class="btn g" href="#cart">Перейти в корзину</a></div></div></div>
+ ${sp.length?`<h2>Характеристики</h2><table class="spec">${sp.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>`:''}
+ ${S.admin?editBox(p):''}
+ ${rel.length?`<h2>Похожие товары</h2><div class="grid">${rel.map(card).join('')}</div>`:''}</div>`;
+}
+function editBox(p){
+ const i=(k,l,t)=>`<div><label>${l}</label><input id="e_${k}" ${t?'type="number" ':''}value="${esc(p[k])}"></div>`;
+ return `<h2>Редактирование</h2><div class="panel"><div class="fg">${i('name','Название')}${i('sku','Артикул')}${i('price','Цена, ₽',1)}${i('stock','Остаток',1)}</div><div style="margin-bottom:10px"><label>Описание</label><textarea id="e_desc" rows="2">${esc(p.desc)}</textarea></div><div style="margin-bottom:10px"><label>Характеристики (каждая с новой строки: Название: значение)</label><textarea id="e_specs" rows="6">${esc(p.specs)}</textarea></div><div style="margin-bottom:10px"><label>Новое фото</label><input id="e_img" type="file" accept="image/*"></div><button class="btn" data-pe="${esc(p.id)}">Сохранить товар</button></div>`;
+}
+function route(){const h=location.hash.slice(1)||'home';if(h.startsWith('p-')){S.v='product';S.pid=h.slice(2)}else S.v=(PUB&&h==='admin')?'home':h}
+function nav(){
+ const l=[['home','Главная'],['catalog','Каталог'],['contacts','Доставка и контакты'],...(window.claude||S.admin?[['admin','⚙ Админ-панель']]:[])];
+ return `<header><div class="w"><a class="logo" href="#home">${esc(SH.name)}</a><nav>${l.map(([k,t])=>`<a href="#${k}" class="${S.v===k?'on':''}">${t}</a>`).join('')}<a href="#cart" class="${S.v==='cart'?'on':''}">🛒 <span id="cc">${cnt()}</span></a></nav></div></header>`;
+}
+function contacts(){
+ return `<div class="w"><h2>Доставка и контакты</h2><div class="box"><b>Доставка</b><br>${esc(SH.delivery)}</div><div class="box"><b>Оплата</b><br>${esc(SH.pay)}</div><div class="box"><b>Контакты</b><br>Телефон: <a href="tel:${esc(SH.phone.replace(/[^+0-9]/g,''))}">${esc(SH.phone)}</a><br>Адрес: ${esc(SH.addr)}<br>${esc(SH.hours)}</div></div>`;
+}
+function shopForm(){
+ const f=(k,l)=>`<div><label>${l}</label><input id="s_${k}" value="${esc(SH[k])}"></div>`;
+ return `<h3>Настройки магазина</h3><div class="panel"><div class="fg">${f('name','Название')}${f('phone','Телефон')}${f('wa','WhatsApp (номер с кодом страны)')}${f('tg','Telegram (логин)')}${f('addr','Адрес')}${f('hours','Часы работы')}</div><div class="fg">${f('delivery','Доставка')}${f('pay','Оплата')}${window.claude?'':'<div><label>Новый пароль (необязательно)</label><input id="s_pw" type="password"></div>'}</div><button class="btn" id="shopsave">Сохранить настройки</button></div>`;
+}
+function cartView(){
+ const it=items(),sum=it.reduce((a,x)=>a+x.p.price*x.n,0);
+ if(!it.length)return `<div class="w"><h2>Корзина</h2><div class="empty">Корзина пуста. <a href="#catalog">Перейти в каталог</a></div></div>`;
+ return `<div class="w"><h2>Корзина</h2>${it.map(({p,n})=>`<div class="box rowc"><span><b>${esc(p.name)}</b><br><span class="sku">${esc(p.sku)} · ${money(p.price)}</span></span><span class="rc"><button class="chip" data-q="${esc(p.id)}" data-d="-1">−</button><b>${n}</b><button class="chip" data-q="${esc(p.id)}" data-d="1">+</button><button class="chip" data-rm="${esc(p.id)}">✕</button></span></div>`).join('')}
+ <div class="pr" style="margin:10px 0">Итого: ${money(sum)}</div>
+ <div class="panel"><div class="fg"><div><label>Имя</label><input id="o_name"></div><div><label>Телефон</label><input id="o_phone" type="tel"></div><div><label>Получение</label><select id="o_del"><option>Самовывоз</option><option>Доставка</option></select></div><div><label>Адрес (для доставки)</label><input id="o_addr"></div></div>
+ <div style="margin-bottom:10px"><label>Комментарий (модель авто, VIN)</label><textarea id="o_com" rows="2"></textarea></div>
+ <button class="btn" data-send="wa">Отправить в WhatsApp</button> <button class="btn g" data-send="tg">Telegram</button> <button class="btn g" data-send="copy">Скопировать заказ</button><div class="sku" id="omsg" style="margin-top:8px"></div></div></div>`;
+}
+function send(k){
+ const v=i=>($('#o_'+i)||{}).value||'',it=items(),m=$('#omsg');
+ if(!v('name').trim()||!v('phone').trim()){m.textContent='Укажите имя и телефон';return}
+ const sum=it.reduce((a,x)=>a+x.p.price*x.n,0);
+ const t='Новый заказ — '+SH.name+NL+it.map(({p,n},i)=>(i+1)+'. '+p.name+' ('+p.sku+') × '+n+' = '+money(p.price*n)).join(NL)+NL+'Итого: '+money(sum)+NL+'Имя: '+v('name')+NL+'Телефон: '+v('phone')+NL+v('del')+(v('addr')?': '+v('addr'):'')+(v('com')?NL+'Комментарий: '+v('com'):'');
+ if(k==='wa'){open('https://wa.me/'+(SH.wa||'').replace(/[^0-9]/g,'')+'?text='+encodeURIComponent(t),'_blank');m.textContent='Отправьте сообщение в открывшемся чате'}
+ else{try{navigator.clipboard.writeText(t);m.textContent='Текст заказа скопирован'}catch(e){m.textContent=t}if(k==='tg')open('https://t.me/'+(SH.tg||'').replace('@',''),'_blank')}
+}
+const ST=['Новый','Подтверждён','Оплачен','Отправлен','Выполнен','Отменён'];
+let DB=null,ORD=[],DRAFT=[];
+async function initDb(){try{DB=window.claude?await claude.use('db'):localDB();if(!DB)return;DB.collection('orders').onSnapshot(s=>{ORD=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.ts||0)-(a.ts||0));renderOrders()},()=>{});renderOrders()}catch(e){}}
+function capND(){S.nd={name:$('#n_name').value.trim(),phone:$('#n_phone').value.trim(),src:$('#n_src').value,note:$('#n_note').value.trim()}}
+function ordForm(){
+ const N=S.nd||{},tot=DRAFT.reduce((a,i)=>a+i.price*i.n,0);
+ return `<div class="panel"><b>Новый заказ</b><div class="fg" style="margin-top:8px"><div><label>Имя клиента</label><input id="n_name" value="${esc(N.name)}"></div><div><label>Телефон</label><input id="n_phone" value="${esc(N.phone)}"></div><div><label>Источник</label><select id="n_src">${['WhatsApp','Telegram','Телефон','В магазине'].map(s=>`<option ${s===N.src?'selected':''}>${s}</option>`).join('')}</select></div></div>
+ <div class="fg"><div><label>Товар</label><select id="n_prod">${DATA.products.map(p=>`<option value="${esc(p.id)}">${esc(p.name)} — ${money(p.price)}</option>`).join('')}</select></div><div><label>Кол-во</label><input id="n_qty" type="number" min="1" value="1"></div></div>
+ <button class="btn s g" id="n_add">+ Добавить позицию</button>
+ ${DRAFT.map((i,k)=>`<div class="rowc" style="margin-top:6px"><span>${esc(i.name)} × ${esc(i.n)} = ${money(i.price*i.n)}</span><button class="chip" data-dx="${k}">✕</button></div>`).join('')}
+ <div style="margin:10px 0"><label>Заметка</label><input id="n_note" value="${esc(N.note)}"></div><div class="pr">Итого: ${money(tot)}</div> <button class="btn" id="n_save">Сохранить заказ</button> <span class="sku" id="n_msg"></span></div>`;
+}
+function renderOrders(){
+ const el=$('#ords');if(!el)return;
+ if(!DB){el.innerHTML='<h3>Заказы</h3><div class="box">Журнал заказов недоступен в этом режиме.</div>';return}
+ const f=S.ofilter||'Все',L=ORD.filter(o=>f==='Все'||o.status===f),rev=ORD.filter(o=>o.status==='Выполнен').reduce((a,o)=>a+(o.total||0),0);
+ el.innerHTML=`<h3>Заказы</h3><div class="box"><b>Всего: ${ORD.length}</b> · в работе: ${ORD.filter(o=>o.status!=='Выполнен'&&o.status!=='Отменён').length} · выручка (выполненные): <b>${money(rev)}</b></div>${ordForm()}
+ <div class="bar">${['Все',...ST].map(x=>`<button class="chip ${f===x?'on':''}" data-of="${x}">${x}</button>`).join('')}</div>
+ ${L.length?L.map(o=>`<div class="box"><div class="rowc"><b>${esc(o.name)} · ${esc(o.phone)}</b><span class="rc"><select style="width:auto" data-os="${esc(o.id)}">${ST.map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select><button class="btn s g" data-od="${esc(o.id)}">Удалить</button></span></div><div class="sku">${new Date(o.ts).toLocaleString('ru-RU')} · ${esc(o.src)}</div><div>${(o.items||[]).map(i=>esc(i.name)+' × '+esc(i.n)).join('<br>')}</div>${o.note?`<div class="desc">${esc(o.note)}</div>`:''}<div class="pr">${money(o.total||0)}</div></div>`).join(''):'<div class="empty">Заказов пока нет</div>'}`;
+}
+function loginHtml(){return `<div class="w"><h2>Вход для администратора</h2><div class="panel" style="max-width:360px"><label>Пароль</label><input id="a_pw" type="password"><div style="margin-top:10px"><button class="btn" id="a_in">Войти</button> <span class="sku" id="a_msg"></span></div></div></div>`}
+async function sha(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function dlBox(){return `<div class="panel"><b>Публикация на хостинге</b><br><span class="sku">Изменения сохранены только в этом браузере. Чтобы их увидели покупатели, скачайте публичную версию сайта (без админки) и загрузите её на хостинг вместо старой.${S.dirty?' <b>Есть неопубликованные изменения.</b>':''}</span><div style="margin-top:8px"><button class="btn" id="dl">Скачать публичную версию</button></div></div>`}
+function dl(){const c=document.documentElement.cloneNode(true);c.querySelector('#app').innerHTML='';c.querySelector('#data').textContent=JSON.stringify({...DATA,shop:{...SH,ph:undefined}}).replace(/</g,'\\u003c');const b=new Blob(['<!doctype html>'+c.outerHTML.replace('const PUB=false;','const PUB=true;')],{type:'text/html'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='index.html';document.body.appendChild(a);a.click();a.remove();S.dirty=0}
+function localDB(){let L=[];try{L=JSON.parse(localStorage.getItem('orders')||'[]')}catch(e){}let cb=null;const sv=()=>{try{localStorage.setItem('orders',JSON.stringify(L))}catch(e){}cb&&cb({docs:L.map(o=>({id:o.id,data:()=>{const r={...o};delete r.id;return r}}))})};
+return{collection:()=>({onSnapshot:f=>{cb=f;sv();return()=>{}},add:async d=>{L.push({...d,id:'o'+Date.now()});sv()},doc:id=>({update:async d=>{Object.assign(L.find(x=>x.id===id)||{},d);sv()},delete:async()=>{L=L.filter(x=>x.id!==id);sv()}})})}}
+function render(){
+ const m=S.v==='catalog'?catalog():S.v==='contacts'?contacts():S.v==='admin'?admin():S.v==='cart'?cartView():S.v==='product'?productView():home();
+ $('#app').innerHTML=nav()+'<main>'+m+'</main><footer><div class="w">© '+esc(SH.name)+' — запчасти для Hyundai, Kia, SsangYong и Land Rover'+(PUB?'':' · <a href="#admin" style="color:inherit">Вход</a>')+'</div></footer>';
+ if(S.v==='catalog')list();
+ if(S.v==='admin')renderOrders();
+}
+async function save(){
+ if(!ART){try{localStorage.setItem('shopdata',JSON.stringify(DATA))}catch(e){}S.dirty=1;render();return}
+ const c=document.documentElement.cloneNode(true);
+ c.querySelector('#app').innerHTML='';
+ c.querySelector('#data').textContent=JSON.stringify(DATA).replace(/</g,'\\u003c');
+ await ART.publish('<!doctype html>'+c.outerHTML);
+}
+function resize(file){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const k=Math.min(1,520/i.width),cv=document.createElement('canvas');cv.width=i.width*k;cv.height=i.height*k;cv.getContext('2d').drawImage(i,0,0,cv.width,cv.height);res(cv.toDataURL('image/jpeg',.72))};i.onerror=()=>res('');i.src=r.result};r.readAsDataURL(file)})}
+document.addEventListener('click',async e=>{
+ const t=e.target.closest('[data-brand],[data-f],[data-pg],[data-del],#add,#save,[data-cart],[data-q],[data-rm],[data-send],[data-upd],[data-hide],#shopsave,[data-of],[data-od],[data-dx],#n_add,#n_save,#a_in,#dl,[data-pe]');if(!t)return;
+ const d=t.dataset;
+ if(d.cart){cartAdd(d.cart,1);t.textContent='Добавлено ✓';return}
+ if(d.q){cartAdd(d.q,+d.d);render();return}
+ if(d.rm){cartAdd(d.rm,-999);render();return}
+ if(d.send){send(d.send);return}
+ if(d.pe){const p=S.admin&&DATA.products.find(x=>x.id===d.pe);if(!p)return;const g=i=>$('#e_'+i).value.trim();p.name=g('name')||p.name;p.sku=g('sku')||p.sku;p.price=+g('price')||0;p.stock=+g('stock')||0;p.desc=g('desc');p.specs=g('specs');const f=$('#e_img').files[0];if(f)p.img=await resize(f);await save();return}
+ if(t.id==='a_in'){let lk=0;try{lk=+localStorage.getItem('lk')||0}catch(e){}if(Date.now()<lk){$('#a_msg').textContent='Слишком много попыток, подождите минуту';return}const h=await sha($('#a_pw').value);if(h===SH.ph){S.admin=true;S.name='Администратор';try{sessionStorage.setItem('adm','1')}catch(e){}initDb();render()}else{S.f=(S.f||0)+1;if(S.f>=5){S.f=0;try{localStorage.setItem('lk',Date.now()+60000)}catch(e){}}$('#a_msg').textContent='Неверный пароль'}return}
+ if(t.id==='dl'){if(S.admin){dl();render()}return}
+ if(d.of){S.ofilter=d.of;renderOrders();return}
+ if(d.od){if(S.admin&&DB)await DB.collection('orders').doc(d.od).delete();return}
+ if(d.dx){capND();DRAFT.splice(+d.dx,1);renderOrders();return}
+ if(t.id==='n_add'){capND();const p=DATA.products.find(x=>x.id===$('#n_prod').value),n=Math.max(1,+$('#n_qty').value||1);if(p)DRAFT.push({id:p.id,name:p.name,price:p.price,n});renderOrders();return}
+ if(t.id==='n_save'){if(!S.admin||!DB)return;capND();const D=S.nd;if(!D.name||!DRAFT.length){$('#n_msg').textContent='Укажите имя и добавьте позицию';return}await DB.collection('orders').add({name:D.name,phone:D.phone||'—',src:D.src,note:D.note,status:'Новый',ts:Date.now(),items:DRAFT.map(i=>({name:i.name,n:i.n,price:i.price})),total:DRAFT.reduce((a,i)=>a+i.price*i.n,0)});DRAFT=[];S.nd={};return}
+ if(d.upd||d.hide){const p=S.admin&&DATA.products.find(x=>x.id===(d.upd||d.hide));if(!p)return;if(d.upd){p.price=+$('#pr_'+p.id).value||0;p.stock=+$('#st_'+p.id).value||0}else p.hidden=!p.hidden;await save();return}
+ if(t.id==='shopsave'){if(!S.admin)return;['name','phone','wa','tg','addr','hours','delivery','pay'].forEach(k=>SH[k]=$('#s_'+k).value.trim());const pw=$('#s_pw');if(pw&&pw.value)SH.ph=await sha(pw.value);await save();return}
+ if(t.dataset.brand){S.brand=t.dataset.brand;S.cat='Все';S.page=1;location.hash='catalog';S.v='catalog';render();scrollTo(0,0)}
+ else if(t.dataset.f){S[t.dataset.f]=t.dataset.val;S.page=1;render()}
+ else if(t.dataset.pg){S.page=+t.dataset.pg;list();scrollTo(0,0)}
+ else if(t.id==='add'){S.form=!S.form;render()}
+ else if(t.dataset.del){if(!S.admin)return;const i=DATA.products.findIndex(p=>p.id===t.dataset.del);if(i>-1){DATA.products.splice(i,1);await save()}}
+ else if(t.id==='save'){
+  const v=i=>$('#f_'+i).value.trim(),name=v('name'),price=+v('price');
+  if(!name||!(price>=0)||!v('price')){$('#msg').textContent='Укажите название и цену';return}
+  const f=$('#f_img').files[0],img=f?await resize(f):'';
+  DATA.products.push({id:'p'+Date.now(),name,brand:v('brand'),cat:v('cat'),sku:v('sku')||'—',price,stock:+v('stock')||0,desc:v('desc'),specs:v('specs'),img});
+  $('#msg').textContent='Публикуем…';
+  try{await save()}catch(err){$('#msg').textContent='Не удалось сохранить'}
+ }
+});
+document.addEventListener('change',e=>{const id=e.target.dataset&&e.target.dataset.os;if(id&&S.admin&&DB)DB.collection('orders').doc(id).update({status:e.target.value})});
+document.addEventListener('input',e=>{if(e.target.id==='q'){S.q=e.target.value;S.page=1;list()}});
+addEventListener('hashchange',()=>{route();render();scrollTo(0,0)});
+route();render();
+(async()=>{try{
+ if(PUB)return;
+ if(!window.claude){try{if(sessionStorage.getItem('adm')==='1'){S.admin=true;S.name='Администратор';initDb();render()}}catch(e){}return}
+ const [u,a]=await Promise.all([claude.use('user'),claude.use('artifact')]);
+ if(u&&a&&await u.canEdit()){ART=a;S.admin=true;initDb();try{const id=await u.id(),p=await u.profiles([id]);S.name=p[id]?.name||''}catch(e){}render()}
+}catch(e){}})();
+</script>
+</body></html>
